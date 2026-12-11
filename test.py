@@ -1,1 +1,1 @@
-print("Login featuere Implemented.")
+print("Logout featuere Implemented.")
